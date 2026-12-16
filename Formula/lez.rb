@@ -4,8 +4,8 @@
 class Lez < Formula
   desc "A modern, fast, and feature-rich replacement for ls written in Rust"
   homepage "https://github.com/fxrdhan/lez"
-  url "https://github.com/fxrdhan/lez/archive/refs/tags/v0.30.0.tar.gz"
-  sha256 "80b5d2b0060fac6b81ad0eb53f451750ec96fae49f53c99e17d191fa058ff01c"
+  url "https://github.com/fxrdhan/lez/archive/refs/tags/v0.31.0.tar.gz"
+  sha256 "0f9d4fc306fe643761a344053a89ad2f410ba8837c0e6e6a9e15430afdbb549b"
   license "EUPL-1.2"
   head "https://github.com/fxrdhan/lez.git", branch: "main"
 
